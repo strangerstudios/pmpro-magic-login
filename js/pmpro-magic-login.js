@@ -1,27 +1,34 @@
 jQuery( document ).ready( function( $ ) {
 
-	// Move the magic login div to after the password submit button.
-	if ( $( '#pmpro-magic-login' ).length ) {
-		$( '#pmpro-magic-login' ).insertAfter( $( '#wp-submit' ).parent() );
-	}
+	// A page can have more than one login form (e.g. a widget and the Log In page form), and every form
+	// built with wp_login_form() gets its own button, so the IDs below can repeat. Match them by attribute
+	// and work inside each button's own form instead of looking elements up by ID.
 
-	$( '#pmpro-magic-login-button' ).on( 'click', function( e ) {
+	// Move each magic login div to after its form's password submit button.
+	$( '[id="pmpro-magic-login"]' ).each( function() {
+		var submit = $( this ).closest( 'form' ).find( '[name="wp-submit"]' ).first();
+		if ( submit.length ) {
+			$( this ).insertAfter( submit.parent() );
+		}
+	} );
+
+	$( '[id="pmpro-magic-login-button"]' ).on( 'click', function( e ) {
 		e.preventDefault();
 
+		var frm = $( this ).closest( 'form' ).get( 0 );
+		if ( ! frm ) {
+			return;
+		}
+
 		// Username/email is required; password is not.
-		var user = document.getElementById( 'user_login' );
+		var user = frm.querySelector( '[name="log"]' );
 		if ( user ) {
 			user.required = true;
 		}
 
-		var pass = document.getElementById( 'user_pass' );
+		var pass = frm.querySelector( '[name="pwd"]' );
 		if ( pass ) {
 			pass.required = false;
-		}
-
-		var frm = document.getElementById( 'loginform' );
-		if ( ! frm ) {
-			return;
 		}
 
 		// Point the form to the magic login action handler.
