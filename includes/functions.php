@@ -202,8 +202,7 @@ function pmpro_ml_handle_frontend_login_submission() {
 		?>
 		<script>
 		jQuery(document).ready(function($) {
-			$('#loginform').remove();
-			$('#pmpro-magic-login').remove();
+			$('.pmpro_card_content #pmpro-magic-login').closest('form').remove();
 			$('.pmpro_card_actions').remove();
 			$('.pmpro_card_content').prepend(
 				'<div class="pmpro_message" id="pmpro_magic_login_confirmation">' +
