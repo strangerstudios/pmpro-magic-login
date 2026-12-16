@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-02T17:15:00+00:00\n"
-"Project-Id-Version: Paid Memberships Pro - Magic Login 1.0.5\n"
+"POT-Creation-Date: 2026-12-16T16:20:41+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Magic Login 1.0.6\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-magic-login\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -86,6 +86,7 @@ msgstr ""
 #: includes/functions.php:189
 #: includes/functions.php:127
 #: includes/functions.php:210
+#: includes/functions.php:209
 msgid "If an account exists for this email address, you'll receive a login link shortly. This link will expire in 15 minutes."
 msgstr ""
 
@@ -98,6 +99,7 @@ msgstr ""
 #: includes/functions.php:191
 #: includes/functions.php:129
 #: includes/functions.php:212
+#: includes/functions.php:211
 msgid "Click here to go back to login."
 msgstr ""
 
@@ -111,6 +113,8 @@ msgstr ""
 #: includes/functions.php:350
 #: includes/functions.php:365
 #: includes/functions.php:373
+#: includes/functions.php:364
+#: includes/functions.php:372
 msgid "Invalid login link."
 msgstr ""
 
@@ -120,6 +124,7 @@ msgstr ""
 #: includes/functions.php:345
 #: includes/functions.php:378
 #: includes/functions.php:382
+#: includes/functions.php:381
 msgid "Login link has expired. Please request a new one."
 msgstr ""
 
@@ -136,12 +141,14 @@ msgstr ""
 #: includes/functions.php:402
 #: includes/functions.php:441
 #: includes/functions.php:445
+#: includes/functions.php:444
 msgid "Log In"
 msgstr ""
 
 #: includes/functions.php:405
 #: includes/functions.php:444
 #: includes/functions.php:448
+#: includes/functions.php:447
 msgid "Click the button below to finish logging in."
 msgstr ""
 
@@ -159,5 +166,6 @@ msgid "Sends a one-time login token for quick and secure sign-in. Please note th
 msgstr ""
 
 #: includes/functions.php:652
+#: includes/functions.php:651
 msgid "Only administrators can edit the Login Link email template."
 msgstr ""
