@@ -2,9 +2,9 @@
 Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, magic link, passwordless login
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +21,10 @@ PMPro Magic Login extends Paid Memberships Pro to allow members to log in using 
 3. Paid Memberships Pro must be installed and activated.
 
 == Changelog ==
+
+= 1.0.6 - 2026-12-16 =
+* BUG FIX: Fixed an issue where the "Email Me a Login Link" button did nothing on login forms with a custom form ID, or submitted the wrong form on pages with more than one login form. #14 (@dparker1005)
+* BUG FIX: Fixed an issue where the login link confirmation could remove the wrong login form when the Log In page had more than one. #14 (@dparker1005)
 
 = 1.0.5 - 2026-12-02 =
 * SECURITY: Login link emails are no longer saved in the email log. #11 (@dparker1005, @kta1kri)
